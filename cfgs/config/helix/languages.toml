@@ -34,14 +34,17 @@ auto-format = true
 [[language]]
 name = "css"
 language-servers = ["vscode-css-language-server", "tailwindcss-language-server"]
+formatter = { command = "prettier", args = ["--parser", "css"] }
 auto-format = true
 
 [[language]]
 name = "scss"
 language-servers = ["vscode-css-language-server", "tailwindcss-language-server"]
+formatter = { command = "prettier", args = ["--parser", "scss"] }
 auto-format = true
 
 [[language]]
 name = "html"
 language-servers = ["vscode-html-language-server", "tailwindcss-language-server"]
+formatter = { command = "prettier", args = ["--parser", "html"] }
 auto-format = true
